@@ -1993,7 +1993,7 @@ function EntryEditor({
             value={title}
             onChange={(event) => setTitle(event.target.value)}
             placeholder="Give today a title"
-            className="w-full rounded-3xl border-2 border-cyan-300/25 bg-white/[0.05] px-5 py-4 text-5xl font-bold leading-tight tracking-[-0.04em] text-white outline-none transition-colors placeholder:text-slate-400 focus:border-cyan-300/60 focus:bg-white/[0.08] sm:px-7 sm:py-5 sm:text-7xl"
+            className="w-full rounded-3xl border-2 border-cyan-300/25 bg-white/[0.05] px-5 py-4 !text-2xl !font-bold !leading-snug text-white outline-none transition-colors placeholder:text-slate-400 focus:border-cyan-300/60 focus:bg-white/[0.08] sm:px-7 sm:py-5 sm:!text-3xl"
           />
           <RichTextEditor value={bodyHtml} onChange={setBodyHtml} knownTags={knownTags} />
           {currentTags.length > 0 ? (

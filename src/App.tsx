@@ -2891,7 +2891,7 @@ function AIIntelligenceView({
     setAiAnswer("Thinking through your timeline memory...");
 
     try {
-      const response = await smartAISearch(searchQuery, entries);
+      const response = await smartAISearch(searchQuery, entries, setAiAnswer);
       if (!response || response.trim().length === 0) {
         setAiAnswer("I couldn't pull up a clear answer for that query. Try rephrasing with a keyword or a date hint.");
         setSearchError("Empty response from the AI.");

@@ -9,6 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "@mlc-ai/web-llm": "^0.2.79",
     "clsx": "2.1.1",
     "react": "19.2.6",
     "react-dom": "19.2.6",
